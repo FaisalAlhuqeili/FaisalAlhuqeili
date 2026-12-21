@@ -1,50 +1,53 @@
- <h1 align="center">Faisal Alhuqeili</h1>
-<p align="center"><strong>Cybersecurity Developer · Blue Team · Network Security</strong></p>
-<p align="center">Riyadh, Saudi Arabia</p>
+# Faisal Alhuqeili
+
+**IT Technician | Cybersecurity | Blue Team | Network Security**
+
+Riyadh, Saudi Arabia
 
 ---
 
 ## About Me
 
-Cybersecurity Developer with a background in IT support, network troubleshooting, and internal systems.
+IT Technician with a background in technical support, network troubleshooting, and internal systems.
 
-I hold a Diploma in Cybersecurity from King Saud University and am currently pursuing a bachelor's degree in Information Technology and Computing, specializing in Networks and Data Security.
+I hold a Diploma in Cybersecurity from King Saud University and am currently pursuing a Bachelor's degree in Information Technology and Computing, specializing in Networks and Data Security.
 
 My primary interests are security operations, threat detection, and incident response.
 
 ## Professional Experience
 
-- Cybersecurity Developer — Gulf Car
-- IT Support and Network Troubleshooting
+- IT Technician — Gulf Car
 - Information Systems Intern — Ministry of Human Resources and Social Development
 
 ## Areas of Focus
 
 - Security Operations (SOC)
 - Blue Team
+- Incident Response
 - Network Security
 - Threat Detection
-- Incident Response
-- Vulnerability Management
+- Vulnerability Assessment
 
-## Cybersecurity Portfolio
+## Cybersecurity Projects
 
-| Project | Status |
+| Project | Description |
 |---|---|
-| SOC Home Lab | Planned |
-| Network Traffic Analysis | Planned |
-| Phishing Analysis | Planned |
-| Incident Response | Planned |
-| Vulnerability Assessment | Planned |
+| [SOC Home Lab](https://github.com/FaisalAlhuqeili/soc-home-lab) | Linux security monitoring |
+| [Network Traffic Analysis](https://github.com/FaisalAlhuqeili/network-traffic-analysis) | Packet and protocol analysis |
+| [Incident Response Lab](https://github.com/FaisalAlhuqeili/incident-response-lab) | SSH log investigation |
+| [Phishing Analysis Lab](https://github.com/FaisalAlhuqeili/phishing-analysis-lab) | Email and URL analysis |
+| [Vulnerability Assessment](https://github.com/FaisalAlhuqeili/vulnerability-assessment-lab) | Network service assessment |
 
-## Education
+## Technical Skills
 
-**Arab Open University**  
-Bachelor's — Networks and Data Security (In Progress)
+- Linux
+- Wireshark
+- Nmap
+- Python
+- Bash
+- TCP/IP
+- Git & GitHub
 
-**King Saud University**  
-Diploma in Cybersecurity — 2025
+## Career Interests
 
----
-
-<p align="center">Focused on developing practical defensive cybersecurity skills.</p>
+Security Operations, Blue Team, and Incident Response.
