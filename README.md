@@ -37,7 +37,7 @@ My primary interests are security operations, threat detection, and incident res
 | [Incident Response Lab](https://github.com/FaisalAlhuqeili/incident-response-lab) | SSH log investigation |
 | [Phishing Analysis Lab](https://github.com/FaisalAlhuqeili/phishing-analysis-lab) | Email and URL analysis |
 | [Vulnerability Assessment](https://github.com/FaisalAlhuqeili/vulnerability-assessment-lab) | Network service assessment |
-
+| [SSH Threat Detection Lab](https://github.com/FaisalAlhuqeili/soc-ssh-detection-lab) | SSH threat detection and authentication monitoring |
 ## Technical Skills
 
 - Linux
